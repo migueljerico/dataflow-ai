@@ -8,5 +8,5 @@ pytest>=9.2.0
 httpx>=0.29.0
 charset-normalizer>=3.5.3
 pyarrow>=26.0.1
-redis>=8.1.0
+redis>=8.2.0
 fpdf2>=2.9.0
